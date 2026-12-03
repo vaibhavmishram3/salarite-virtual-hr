@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.db
+.env
+.venv/
+venv/
+node_modules/
+frontend/dist/
+frontend/.env.local
+.pytest_cache/
+.env.*
+!.env.example
+!**/.env.example
+!.env.*.example
+!**/.env.*.example
+*.db-journal
+.vercel/
